@@ -1,0 +1,51 @@
+## Visual Studio and .NET
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+out/
+artifacts/
+publish/
+
+# NuGet & packages
+*.nupkg
+packages/
+.nuget/
+project.lock.json
+
+# Rider
+*.sln.iml
+_ReSharper*/
+*.DotSettings.user
+
+# VS Code
+.history/
+
+# ASP.NET / app settings
+appsettings.*.Local
+secrets.json
+local.settings.json
+
+# Logs and telemetry
+*.log
+*.tlog
+*.vspscc
+
+# OS generated
+Thumbs.db
+.DS_Store
+
+# Temporary
+temp/
+tmp/
+
+# Tooling
+.dotnet/
+wwwroot/
